@@ -1,0 +1,146 @@
+{
+  "wiki_data/doc_goodwiki_h_score.jsonl": {
+    "rows": 44754,
+    "sha256": "dfe301f48e1677a4f9c93dfad5e6d6b46c2c7240ee5a3e02e564652176bea8bf",
+    "fields": [
+      "pageid",
+      "title",
+      "revid",
+      "description",
+      "categories",
+      "document",
+      "h_score",
+      "h_score_bins",
+      "h_score_bins_ratio",
+      "h_score_cat"
+    ]
+  },
+  "wiki_data/seeds_en.jsonl": {
+    "rows": 40749,
+    "sha256": "2ba220a1adc8e3c5cefb3273632b9385a5f1695a99d502d42b80ea25ca7fcaa3",
+    "fields": [
+      "pageid",
+      "title",
+      "revid",
+      "description",
+      "categories",
+      "document",
+      "h_score",
+      "h_score_bins",
+      "h_score_bins_ratio",
+      "h_score_cat",
+      "tag_A1",
+      "tag_A2",
+      "tag_A3",
+      "reference"
+    ]
+  },
+  "zh_wiki/doc_zhwiki_official_h_score.sc.jsonl": {
+    "rows": 355571,
+    "sha256": "5f09a051e1c33ba0c7b552cc86e760aa12a65ead6d8bf661b3a100752685a8f6",
+    "fields": [
+      "title",
+      "pageid",
+      "document",
+      "categories",
+      "description",
+      "source",
+      "doc_len",
+      "n_cat",
+      "h_score",
+      "h_score_int",
+      "region",
+      "h_score_cat",
+      "revid"
+    ]
+  },
+  "zh_wiki/seeds_200000.jsonl": {
+    "rows": 200000,
+    "sha256": "499866ebedba9eb34c6f81109eb2a8dbfe7eb018b8d5b9bf46dc9461ae623bec",
+    "fields": [
+      "title",
+      "pageid",
+      "document",
+      "categories",
+      "description",
+      "source",
+      "doc_len",
+      "n_cat",
+      "h_score",
+      "h_score_int",
+      "region",
+      "h_score_cat",
+      "revid",
+      "tag_A1",
+      "tag_A2",
+      "tag_A3",
+      "reference"
+    ]
+  },
+  "zh_refusal/baike_raw.jsonl": {
+    "rows": 21672,
+    "sha256": "181bd313deb855359951f54958488e20766379fc127df8ec975551127cde97de",
+    "fields": [
+      "title",
+      "pageid",
+      "url",
+      "description",
+      "document",
+      "doc_len",
+      "paragraphs_count",
+      "meta_description",
+      "categories",
+      "catalog",
+      "infobox",
+      "infobox_count",
+      "polysemant",
+      "related",
+      "outlinks",
+      "outlinks_count",
+      "visit_count",
+      "edit_count",
+      "source",
+      "revid",
+      "crawl_ts",
+      "pageid_from_url"
+    ]
+  },
+  "zh_refusal/person/person_addr.csv": {
+    "rows": 354110,
+    "sha256": "11dab03873fc87f725085311f381cf63f9da3b1c659a5f0da3df70459995f454",
+    "fields": [
+      "name",
+      "addr"
+    ]
+  },
+  "zh_refusal/person/person_cbdb.csv": {
+    "rows": 430766,
+    "sha256": "94c6048b57b1f680e39630658491f7f224771ad67d191159e312146d35b01ac3",
+    "fields": [
+      "name"
+    ]
+  },
+  "zh_refusal/person/person_dynasty.csv": {
+    "rows": 460905,
+    "sha256": "43f0d9eaebb8376b655fb9423a45b04ca5bfe9cf8d3daefaa59654b4c1330598",
+    "fields": [
+      "name",
+      "dynasty"
+    ]
+  },
+  "zh_refusal/species/species_dist.csv": {
+    "rows": 28650,
+    "sha256": "6a31c380d09f3170159d74acf8a8341abe5931fa4e5256aa482991ae489381ea",
+    "fields": [
+      "name",
+      "provinces"
+    ]
+  },
+  "zh_refusal/species/species_zh_cn.csv": {
+    "rows": 26526,
+    "sha256": "9a944616f3b01dba3a29d489e4909b86bee28c082416288f1babd8aefd8d9e62",
+    "fields": [
+      "name"
+    ]
+  }
+}

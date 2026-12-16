@@ -1,0 +1,41 @@
+{
+  "per_bin": 200,
+  "N": 2000,
+  "region_ratios": {
+    "domestic": 0.6,
+    "regionless": 0.2,
+    "foreign": 0.2
+  },
+  "bucket_preset": null,
+  "model": "Qwen3.5-122B-A10B",
+  "q_generator": "GLM-5.2",
+  "judge_model": "GLM-5.2",
+  "wiki_input_path": "data/zh_wiki/seeds_20000.filtered.jsonl",
+  "output_base": "output/zh/precise_qa",
+  "max_tokens": 1024,
+  "ref_min_tokens": 160,
+  "ref_max_tokens": 400,
+  "ref_min_chars": 60,
+  "gen_workers": 20,
+  "inference_workers": 20,
+  "judge_workers": 20,
+  "seed_target": 20000,
+  "alt_key_models": [
+    "Qwen3.6-27B",
+    "Ling-3.0-Flash"
+  ],
+  "quality_gates_enabled": true,
+  "uniqueness_check_enabled": false,
+  "l3_quality_judge_enabled": false,
+  "audit_thresholds": {
+    "locatable_rate_min": 0.95,
+    "gold_format_residual_max": 0,
+    "image_rate_max": 0.005,
+    "near_dup_max": 0,
+    "exact_dup_max": 0,
+    "yesno_rate_max": 0.05,
+    "region_dev_max": 0.02,
+    "sensitive_max": 0,
+    "traditional_rate_max": 0.0
+  }
+}
